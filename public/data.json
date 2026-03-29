@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-rounder",
+    "rating": 92,
+    "batStyle": "Left-hand bat",
+    "bowlingStyle": "Slow left-arm orthodox",
+    "price": 150000,
+    "playerImg": "https://i.ibb.co.com/4ZhpXW43/Virat-kohli.jpg"
+  },
+  {
+    "id": 2,
+    "playerName": "Virat Kohli",
+    "playerCountry": "India",
+    "playerType": "Batsman",
+    "rating": 95,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "price": 200000,
+    "playerImg": "https://i.ibb.co.com/4ZhpXW43/Virat-kohli.jpg"
+  },
+  {
+    "id": 3,
+    "playerName": "Babar Azam",
+    "playerCountry": "Pakistan",
+    "playerType": "Batsman",
+    "rating": 93,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 180000,
+    "playerImg": "https://i.ibb.co.com/4ZhpXW43/Virat-kohli.jpg"
+  },
+  {
+    "id": 4,
+    "playerName": "Rashid Khan",
+    "playerCountry": "Afghanistan",
+    "playerType": "Bowler",
+    "rating": 91,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "Legbreak googly",
+    "price": 160000,
+    "playerImg": "https://i.ibb.co.com/4ZhpXW43/Virat-kohli.jpg"
+  },
+  {
+    "id": 5,
+    "playerName": "Jos Buttler",
+    "playerCountry": "England",
+    "playerType": "Wicketkeeper-Batsman",
+    "rating": 90,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "N/A",
+    "price": 175000,
+    "playerImg": "https://i.ibb.co.com/4ZhpXW43/Virat-kohli.jpg"
+  },
+  {
+    "id": 6,
+    "playerName": "Mustafizur Rahman",
+    "playerCountry": "Bangladesh",
+    "playerType": "Bowler",
+    "rating": 88,
+    "batStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm fast-medium",
+    "price": 120000,
+    "playerImg": "https://i.ibb.co.com/4ZhpXW43/Virat-kohli.jpg"
+  },
+  {
+    "id": 7,
+    "playerName": "Glenn Maxwell",
+    "playerCountry": "Australia",
+    "playerType": "All-rounder",
+    "rating": 89,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 140000,
+    "playerImg": "https://i.ibb.co.com/4ZhpXW43/Virat-kohli.jpg"
+  },
+  {
+    "id": 8,
+    "playerName": "Trent Boult",
+    "playerCountry": "New Zealand",
+    "playerType": "Bowler",
+    "rating": 87,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "Left-arm fast-medium",
+    "price": 130000,
+    "playerImg": "https://i.ibb.co.com/4ZhpXW43/Virat-kohli.jpg"
+  },
+  {
+    "id": 9,
+    "playerName": "David Miller",
+    "playerCountry": "South Africa",
+    "playerType": "Batsman",
+    "rating": 86,
+    "batStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 110000,
+    "playerImg": "https://i.ibb.co.com/4ZhpXW43/Virat-kohli.jpg"
+  },
+  {
+    "id": 10,
+    "playerName": "Hardik Pandya",
+    "playerCountry": "India",
+    "playerType": "All-rounder",
+    "rating": 88,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast-medium",
+    "price": 145000,
+    "playerImg": "https://i.ibb.co.com/4ZhpXW43/Virat-kohli.jpg"
+  },
+  {
+    "id": 11,
+    "playerName": "Litton Das",
+    "playerCountry": "Bangladesh",
+    "playerType": "Wicketkeeper-Batsman",
+    "rating": 85,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "N/A",
+    "price": 100000,
+    "playerImg": "https://i.ibb.co.com/4ZhpXW43/Virat-kohli.jpg"
+  },
+  {
+    "id": 12,
+    "playerName": "Wanindu Hasaranga",
+    "playerCountry": "Sri Lanka",
+    "playerType": "All-rounder",
+    "rating": 89,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "Legbreak",
+    "price": 135000,
+    "playerImg": "https://i.ibb.co.com/4ZhpXW43/Virat-kohli.jpg"
+  }
+]
